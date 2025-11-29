@@ -1,0 +1,69 @@
+body {
+	font-family: Arial, sans-serif;
+	margin: 20px;
+	background: #f6f8fb;
+	color: #222;
+}
+
+.container {
+	max-width: 1000px;
+	margin: 0 auto;
+	background: white;
+	padding: 20px;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+	border-radius: 8px;
+}
+
+h1, h2 {
+	color: #2b5aa6;
+}
+
+table {
+	width: 100%;
+	border-collapse: collapse;
+	margin-top: 10px;
+}
+
+table th, table td {
+	padding: 8px;
+	border: 1px solid #ddd;
+	text-align: left;
+}
+
+a.button {
+	display: inline-block;
+	padding: 6px 10px;
+	background: #2b5aa6;
+	color: white;
+	text-decoration: none;
+	border-radius: 4px;
+}
+
+.form-row {
+	margin: 8px 0;
+}
+
+.form-row label {
+	display: block;
+	margin-bottom: 4px;
+}
+
+input[type="text"], input[type="number"], input[type="date"], select {
+	width: 100%;
+	padding: 8px;
+	border: 1px solid #ccc;
+	border-radius: 4px;
+}
+
+.topbar {
+	margin-bottom: 16px;
+	display: flex;
+	gap: 12px;
+}
+
+.badge {
+	background: #e8eefc;
+	padding: 4px 8px;
+	border-radius: 4px;
+	color: #2b5aa6;
+}
